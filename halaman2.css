@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #faf7f2;
+  color: #444; /*warna tulisan dikonten*/
+  animation: fadeIn 1s ease;
+}
+@keyframes fadeIn { /*animasi head*/
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+header {
+  background: linear-gradient(135deg, #c79a8d, #f6e7db);
+  padding: 60px /*lebar*/ 20px;
+  text-align: center;
+  color: white;
+  border-bottom-left-radius: 40px; /*ketumpulan*/
+  border-bottom-right-radius: 40px;
+}
+header h1 { /*koleksi perhiasan....*/
+  margin: 0;
+  font-size: 2.3em;
+}
+header p {
+  font-size: 1.1em; /*detail ddesain....*/
+  margin-top: 10px; /*jarak dr yg atas*/
+}
+.isi {
+  display:flex;
+  flex-wrap: wrap; /*kalo konten terlalu banya otomatis pindah bawah*/
+  justify-content: center; /*semua item tengah*/
+  gap: 20px; /*jarak perkonten*/
+  padding: 40px 20px;
+}
+.isi-konten {
+  background: white;
+  width: 300px; /*lebar tiap konten*/
+  border-radius: 15px; /*pinggiran bulat*/
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); /*bayangan bawah konten*/
+  text-align: center;
+  overflow: hidden; /*gambar yang besar terpotong sesuai konten*/
+  transition: transform 0.3s ease; /*efek saat berubah posisi*/
+}
+.isi-konten:hover { /*efek saat kursor diarahkan*/
+  transform: translateY(-8px);
+}
+.isi-konten img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease; 
+}
+.isi-konten:hover img { /*efek kursor diarahin gambar zoom*/
+  transform: scale(1.1);
+}
+.isi-konten h3 {
+  margin: 15px /*atas*/ 0 10px /*bawah*/; /*jarak*/
+  color: #c27b6b;
+}
+.isi-konten p {
+  padding: 0 15px 15px; /*jarak*/
+}
+a.pencetan {
+  display: inline-block; /*link <a> jadi seperti tombol(bisa diatur)*/
+  background-color: #c27b6b;
+  color: white;
+  padding: 15px /*atas bawah*/ 30px /*kanan kiri*/; /*ruang dlm tombol*/
+  text-decoration: none; /*menghilangkan garis bawah default pada link*/
+  border-radius: 8px; /*sudut bulat*/
+  box-shadow: 0 0 10px rgba(194,123,107,0.5); /*efek bayangan*/
+  transition: 0.3s;
+  margin-top: 30px; /*jarak tombol ieatas*/
+  margin-bottom: 30px;
+}
+a.pencetan:hover { /*saat kursor diarahkan*/
+  background-color: #a56455; /*jadi lbh gelap*/
+  transform: scale(1.05); /*efek membesar*/
+  box-shadow: 0 0 15px rgba(194,123,107,0.8); /*bayangan lbh besar*/
+}
+

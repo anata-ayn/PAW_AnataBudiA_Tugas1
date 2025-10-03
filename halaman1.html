@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perhiasan Mewah - Beranda</title>
+  <style>
+    body, html { 
+      margin: 0; /*tepi*/
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      height: 100%;
+    }
+    .tulisan {
+      background: url('bg.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex; /*diatur fleksibel*/
+      flex-direction: column; /*atas kebawah (row samping)*/
+      justify-content: center; /*atas bawah*/
+      align-items: center; /*posisi kanan kiri*/
+      color: white;
+      text-shadow: 0 4px 12px rgba(189, 87, 61, 0.4);
+      animation: fadeIn 1s ease;
+    }
+    @keyframes fadeIn { /*animasi css yg kotak*/
+      from {opacity: 0;} 
+      to {opacity: 1;}
+    }
+    .tulisan h1 {
+      font-size: 4em; /*ciel dor*/
+      margin: 0;
+    }
+    .tulisan p {
+      font-size: 1.5em; /*koleksi ekslusif.....*/
+      margin: 20px 0; /*jarak atas bawah*/
+    }
+    .pencetan { /*pencetan kotak*/
+      background-color: #c27b6b;
+      color: white;
+      padding: 15px /*keatas*/ 35px /*samping*/;
+      border-radius: 8px; /*ketumpulan*/
+      text-decoration: none; 
+      font-weight: bold;
+      transition: 0.3; /*cepat lambat efek*/
+      box-shadow: 0 0 10px rgba(194,123,107,0.5);
+    }
+    .pencetan:hover {
+      transform: scale(1.05); /*besar kecil efek*/
+      box-shadow: 0 0 20px rgba(194,123,107,0.8);
+      background-color: #a56455;
+    }
+  </style>
+</head>
+<body>
+  <section class="tulisan">
+    <h1>Ciel d’Or</h1>
+    <p>Koleksi Eksklusif Untuk Tampil Lebih Menarik</p>
+    <a href="halaman2.html" class="pencetan">Lihat Koleksi →</a>
+  </section>
+</body>
+</html>
